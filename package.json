@@ -1,0 +1,12 @@
+{
+  "name": "mental-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vercel dev",
+    "build": "echo No build step - static site with serverless api"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mental Chatbot — Mind Care 360</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <img src="https://huggingface.co/front/assets/huggingface_logo.svg" alt="logo" class="logo" />
+      <div>
+        <h1>Mind Care 360 — Mental Chatbot</h1>
+        <p class="subtitle">A calm, empathetic AI assistant (powered by Hugging Face)</p>
+      </div>
+    </header>
+
+    <main class="main">
+      <div id="chat" class="chat"></div>
+
+      <form id="form" class="composer" onsubmit="return false;">
+        <input id="input" autocomplete="off" placeholder="How are you feeling today?" />
+        <button id="send">Send</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <small>Built for Mind Care 360 — replace HUGGINGFACE API key in Vercel env when deploying.</small>
+    </footer>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
